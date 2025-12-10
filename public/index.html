@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Конвертер температур</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+    h1 {
+      color: #2c3e50;
+      text-align: center;
+    }
+    pre {
+      background: #eee;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Конвертер температур</h1>
+  <p>Используйте API-эндпоинты для конвертации:</p>
+  <ul>
+    <li><code>GET /api/convert/25/from/celsius/to/fahrenheit</code></li>
+    <li><code>GET /api/convert?value=25&from=celsius&to=fahrenheit</code></li>
+    <li><code>POST /api/convert</code> с телом: <code>{"value":25,"from":"celsius","to":"fahrenheit"}</code></li>
+  </ul>
+  <p>Поддерживаемые шкалы: <code>celsius</code>, <code>fahrenheit</code>, <code>kelvin</code>.</p>
+</body>
+</html>
